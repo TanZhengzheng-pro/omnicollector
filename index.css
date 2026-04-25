@@ -1,0 +1,102 @@
+:root {
+  --theme-bg: #eae5d7;
+  --theme-surface: #f5f1e6;
+  --theme-surface-soft: #f8f5ec;
+  --theme-ink: #17171b;
+  --theme-muted: #47444a;
+  --theme-border: rgba(23, 23, 27, 0.18);
+  --theme-accent: #dfa8ca;
+  --theme-shadow: 0 10px 24px rgba(23, 23, 27, 0.08);
+  --font-sans:
+    "Segoe UI Variable",
+    "Segoe UI",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    "Noto Sans SC",
+    "Source Han Sans SC",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  --font-sans-ja:
+    "Noto Sans JP",
+    "Hiragino Kaku Gothic ProN",
+    "Yu Gothic UI",
+    "Yu Gothic",
+    "Meiryo",
+    "Segoe UI",
+    sans-serif;
+  --font-mono:
+    "Cascadia Mono",
+    "Cascadia Code",
+    "JetBrains Mono",
+    "Consolas",
+    "SFMono-Regular",
+    "Noto Sans Mono CJK SC",
+    "Microsoft YaHei UI",
+    monospace;
+}
+
+@font-face {
+  font-family: "SF Cartoonist Hand";
+  src: local("SF Cartoonist Hand"), local("SFCartoonistHand"), local("SF Cartoonist");
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--theme-ink);
+  background:
+    radial-gradient(circle at 88% 10%, rgba(223, 168, 202, 0.22) 0%, rgba(223, 168, 202, 0) 42%),
+    radial-gradient(circle at 12% 86%, rgba(168, 187, 220, 0.2) 0%, rgba(168, 187, 220, 0) 40%),
+    #eae5d7;
+  background-attachment: fixed;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html:lang(zh) body {
+  font-family: var(--font-sans);
+}
+
+html:lang(ja) body {
+  font-family: var(--font-sans-ja);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--font-mono);
+}
+
+#root {
+  isolation: isolate;
+}
+
+
+
+
+

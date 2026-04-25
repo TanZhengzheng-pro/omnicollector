@@ -1,0 +1,9 @@
+
+{
+  "name": "Copy of OmniCollector AI",
+  "description": "保留小红书，和合集链接。当下解决不了防爬问题，暂且搁置。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
